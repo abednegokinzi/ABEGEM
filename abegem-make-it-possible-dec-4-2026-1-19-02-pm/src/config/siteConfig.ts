@@ -33,24 +33,24 @@ export const SITE_CONFIG = {
       placeholderNote: 'Emplacement prêt à configurer dans src/config/siteConfig.ts',
     },
     facebook: {
-      url: '', // Exemple : 'https://facebook.com/abegem'
+      url: 'https://www.facebook.com/share/1EnERXGQcC/?mibextid=wwXIfr',
       label: 'Facebook',
-      placeholderNote: 'Lien Page Facebook à compléter',
+      placeholderNote: 'Bientôt disponible',
     },
     instagram: {
       url: '', // Exemple : 'https://instagram.com/abegem'
       label: 'Instagram',
-      placeholderNote: 'Lien Compte Instagram à compléter',
+      placeholderNote: 'Bientôt disponible',
     },
     tiktok: {
       url: '', // Exemple : 'https://tiktok.com/@abegem'
       label: 'TikTok',
-      placeholderNote: 'Lien Compte TikTok à compléter',
+      placeholderNote: 'Bientôt disponible',
     },
     other: {
       label: 'Autres réseaux (LinkedIn / YouTube)',
       url: '', // Exemple : 'https://linkedin.com/company/abegem'
-      placeholderNote: 'Lien réseau complémentaire à compléter',
+      placeholderNote: 'Bientôt disponible',
     },
   },
 } as const;
