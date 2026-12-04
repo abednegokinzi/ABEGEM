@@ -23,7 +23,7 @@ export function ServicesSection() {
             NOS SECTEURS DE SERVICES
           </p>
           <h2 className="mt-3 font-display text-3xl sm:text-4xl font-bold tracking-tight text-white text-balance">
-            Trois pôles spécialisés, pensés pour répondre à chaque besoin concret.
+            Des pôles spécialisés, pensés pour répondre à chaque besoin concret.
           </h2>
           <p className="mt-4 text-base text-slate-300 leading-relaxed">
             Chaque pôle ABEGEM dispose de son propre savoir-faire métier et d’un contact WhatsApp
