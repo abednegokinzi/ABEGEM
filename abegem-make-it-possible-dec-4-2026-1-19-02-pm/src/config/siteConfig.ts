@@ -35,7 +35,7 @@ export const SITE_CONFIG = {
     facebook: {
       url: 'https://www.facebook.com/share/1EnERXGQcC/?mibextid=wwXIfr',
       label: 'Facebook',
-      placeholderNote: 'Bientôt disponible',
+      placeholderNote: 'Bientôt 🔜',
     },
     instagram: {
       url: '', // Exemple : 'https://instagram.com/abegem'
