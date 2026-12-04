@@ -1,0 +1,8 @@
+{
+  "name": "ABEGEM — Make It Possible",
+  "description": "Entreprise fondée le 9 octobre 2026 par Abed-Négo Kinzi et Gemima Tenda, dédiée à la digitalisation de l'Afrique (ABEGEM Digital, ABEGEM Arts et ABEGEM Boostage).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
