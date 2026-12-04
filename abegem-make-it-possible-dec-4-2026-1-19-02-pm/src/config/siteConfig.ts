@@ -28,7 +28,7 @@ export const SITE_CONFIG = {
    */
   channels: {
     gmail: {
-      address: '', // Exemple : 'abegem.officiel@gmail.com'
+      address: 'abegem.sarl@gmail.com',
       label: 'Adresse Gmail professionnelle',
       placeholderNote: 'Emplacement prêt à configurer dans src/config/siteConfig.ts',
     },
