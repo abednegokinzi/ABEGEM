@@ -4,6 +4,7 @@
  */
 
 import { AboutSection } from './components/AboutSection';
+import { AutomationSection } from './components/AutomationSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { HeroSection } from './components/HeroSection';
@@ -27,6 +28,7 @@ export default function App() {
         <HeroSection />
         <AboutSection />
         <ServicesSection />
+        <AutomationSection />
         <WhyAbegemSection />
         <ContactSection />
       </main>
