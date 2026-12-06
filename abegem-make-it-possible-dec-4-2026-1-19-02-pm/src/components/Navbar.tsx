@@ -7,6 +7,7 @@ const DESKTOP_NAV_LINKS = [
   { href: '#a-propos', label: 'À propos' },
   { href: '#services', label: 'Nos services' },
   { href: '#production-video', label: 'Production vidéo' },
+  { href: '#redaction-communication', label: 'Rédaction & communication' },
   { href: '#automatisation', label: 'Automatisation & IA' },
   { href: '#pourquoi-abegem', label: 'Pourquoi choisir ABEGEM ?' },
 ];
@@ -16,6 +17,7 @@ const MOBILE_NAV_LINKS = [
   { href: '#a-propos', label: 'À propos' },
   { href: '#services', label: 'Nos services' },
   { href: '#production-video', label: 'Production vidéo' },
+  { href: '#redaction-communication', label: 'Rédaction & communication' },
   { href: '#automatisation', label: 'Automatisation & IA' },
   { href: '#pourquoi-abegem', label: 'Pourquoi choisir ABEGEM ?' },
   { href: '#contact', label: 'Contact' },
