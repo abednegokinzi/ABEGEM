@@ -12,6 +12,7 @@ import { Navbar } from './components/Navbar';
 import { ServicesSection } from './components/ServicesSection';
 import { VideoProductionSection } from './components/VideoProductionSection';
 import { WhyAbegemSection } from './components/WhyAbegemSection';
+import { WritingCommunicationSection } from './components/WritingCommunicationSection';
 
 export default function App() {
   return (
@@ -23,6 +24,7 @@ export default function App() {
         <AboutSection />
         <ServicesSection />
         <VideoProductionSection />
+        <WritingCommunicationSection />
         <AutomationSection />
         <WhyAbegemSection />
         <ContactSection />
