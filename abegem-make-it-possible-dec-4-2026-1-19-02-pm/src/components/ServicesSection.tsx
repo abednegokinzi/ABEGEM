@@ -27,7 +27,11 @@ export function ServicesSection() {
           </h2>
           <p className="mt-4 text-base text-slate-300 leading-relaxed">
             Chaque pôle ABEGEM dispose de son propre savoir-faire métier et d’un contact WhatsApp
-            direct pour démarrer rapidement votre projet ou votre commande.
+            direct pour démarrer rapidement votre projet ou votre commande. Nos prestations peuvent
+            être réalisées en français ou en anglais, selon vos besoins.
+          </p>
+          <p className="mt-3 text-sm font-medium text-[#E5C158]">
+            Français &amp; English — Nous accompagnons nos clients dans les deux langues.
           </p>
         </div>
 
