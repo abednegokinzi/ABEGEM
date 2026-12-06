@@ -22,7 +22,8 @@ export function VideoProductionSection() {
         <motion.div initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.45 }} className="max-w-3xl">
           <p className="text-xs font-semibold tracking-[0.18em] text-[#E5C158]">IMAGE • MOUVEMENT • CRÉATIVITÉ</p>
           <h2 className="mt-3 text-balance font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">Production vidéo & création audiovisuelle</h2>
-          <p className="mt-4 text-base leading-relaxed text-slate-300">Donnez vie à vos idées en images. ABEGEM vous accompagne dans la prise de vue, le montage et la réalisation de contenus vidéo qui racontent votre histoire, valorisent votre marque ou font rayonner votre musique.</p>
+          <p className="mt-4 text-base leading-relaxed text-slate-300">Donnez vie à vos idées en images. ABEGEM vous accompagne dans la prise de vue, le montage et la réalisation de contenus vidéo qui racontent votre histoire, valorisent votre marque ou font rayonner votre musique. L’accompagnement et les contenus peuvent être proposés en français ou en anglais.</p>
+          <p className="mt-3 text-sm font-medium text-[#E5C158]">Production &amp; accompagnement en français et en anglais.</p>
         </motion.div>
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {VIDEO_SERVICES.map((service, index) => {
