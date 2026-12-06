@@ -26,10 +26,6 @@ export function HeroSection() {
             <p className="text-xs sm:text-sm font-medium tracking-[0.2em] text-[#E5C158] mb-4">
               {SITE_CONFIG.companyName} · {SITE_CONFIG.slogan}
             </p>
-            <div className="mb-5 inline-flex w-fit items-center gap-2 rounded-full border border-[#D4AF37]/35 bg-[#D4AF37]/10 px-4 py-2 text-xs sm:text-sm font-semibold text-[#F1D98A]">
-              <span aria-hidden="true">🌍</span>
-              Services disponibles en français et en anglais · Services available in French and English
-            </div>
 
             <h1 className="font-display text-[clamp(2.25rem,4vw,3.75rem)] font-bold leading-[1.08] tracking-tight text-white text-balance">
               L’innovation technologique, l’art et la communication digitale au service de l’Afrique.
