@@ -20,7 +20,8 @@ export function WritingCommunicationSection() {
         <motion.div initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.45 }} className="max-w-3xl">
           <p className="text-xs font-semibold tracking-[0.18em] text-[#E5C158]">LES MOTS QUI DONNENT DE LA PORTÉE À VOS IDÉES</p>
           <h2 className="mt-3 text-balance font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">Rédaction & communication</h2>
-          <p className="mt-4 text-base leading-relaxed text-slate-300">ABEGEM vous accompagne dans la création de contenus écrits pertinents et professionnels. Pour votre site, vos campagnes ou vos réseaux sociaux, nous donnons à vos idées des mots qui informent, valorisent et convainquent.</p>
+          <p className="mt-4 text-base leading-relaxed text-slate-300">ABEGEM vous accompagne dans la création de contenus écrits pertinents et professionnels. Pour votre site, vos campagnes ou vos réseaux sociaux, nous donnons à vos idées des mots qui informent, valorisent et convainquent. Nous rédigeons et adaptons vos contenus en français comme en anglais.</p>
+          <p className="mt-3 text-sm font-medium text-[#E5C158]">Rédaction bilingue : français &amp; English.</p>
         </motion.div>
 
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
