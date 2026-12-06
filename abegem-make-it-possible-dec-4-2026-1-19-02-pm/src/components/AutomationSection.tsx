@@ -27,7 +27,8 @@ export function AutomationSection() {
           <div className="max-w-3xl">
             <p className="text-xs font-semibold tracking-[0.18em] text-[#E5C158]">AUTOMATISATION & INTELLIGENCE ARTIFICIELLE</p>
             <h2 className="mt-3 font-display text-3xl sm:text-4xl font-bold tracking-tight text-white text-balance">Faites travailler vos outils et vos agents IA à votre place.</h2>
-            <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">ABEGEM conçoit des automatisations et des agents IA adaptés à votre activité. Automatisez les tâches répétitives, améliorez le suivi de vos clients et libérez du temps pour ce qui compte vraiment.</p>
+            <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">ABEGEM conçoit des automatisations et des agents IA adaptés à votre activité. Automatisez les tâches répétitives, améliorez le suivi de vos clients et libérez du temps pour ce qui compte vraiment. Nos solutions peuvent être configurées pour accompagner des échanges en français et en anglais.</p>
+            <p className="mt-3 text-sm font-medium text-[#E5C158]">Solutions pensées pour des échanges en français et en anglais.</p>
           </div>
 
           <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
